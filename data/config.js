@@ -120,6 +120,18 @@ window.PORTFOLIO_CONFIG = {
     // ---------- PROJECT ----------
     projects: [
       {
+        title: "Automated UI Testing with Playwright & Pytest: Login, Logout, and Search Product (Automation Exercise)",
+        description: "Mengembangkan pengujian UI otomatis menggunakan Python, Playwright, dan Pytest untuk fitur Login, Logout, dan Search Product pada website Automation Exercise, dilengkapi Allure Report untuk pelaporan hasil pengujian yang jelas dan terstruktur.",
+        tags: ["Python", "Pytest", "Playwright", "Allure Report"],
+        url: "https://github.com/fadilsastromidjojo/Automation-Testing-Website-AutomationExercise",
+      },
+      {
+        title: "API Test Automation Using Pytest and Allure Report on the Airport Gap API",
+        description: "Mengembangkan framework pengujian API otomatis menggunakan Python, Pytest untuk memvalidasi endpoint utama pada Airport Gap API. Mencakup pengujian skenario positif dan negatif, autentikasi token, validasi status code serta response schema, dan operasi CRUD yang dilengkapi laporan hasil pengujian terstruktur.",
+        tags: ["Python", "Pytest", "Postman", "Allure Report"],
+        url: "https://github.com/fadilsastromidjojo/Automation-Testing-API-AirportGap",
+      },
+      {
         title: "Functional Testing and Usability Enhancement pada Modul PIM OrangeHRM",
         description: "Pengujian Fungsi dan Peningkatan Usability Modul PIM OrangeHRM. Dan ditemukan bug pada search data employee.",
         tags: ["QA", "Manual Testing", "Postman"],
