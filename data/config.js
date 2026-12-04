@@ -12,7 +12,7 @@ window.PORTFOLIO_CONFIG = {
   
     // ---------- SOSIAL ----------
     socials: [
-      { label: "GitHub",   url: "https://github.com/fadilsastromidjojo?tab=repositories" },
+      { label: "GitHub",   url: "https://github.com/fadilsastromidjojo" },
       { label: "LinkedIn", url: "https://linkedin.com/in/fadillah-rizky-abi-awallia/" },
       { label: "Email",    url: "mailto:fadilsastromidjojo@gmail.com" },
     ],
