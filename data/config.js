@@ -50,6 +50,18 @@ window.PORTFOLIO_CONFIG = {
     // ---------- SERTIFIKAT ----------
     certificates: [
       {
+        title: "QA Automation Engineer Bootcamp",
+        issuer: "Nusacodes",
+        year: "2026",
+        fileId: "1cVr0nIZ0NfXx_6cMieNDV5x3-7xx7R6b",
+      },
+      {
+        title: "QA Automation Engineer Bootcamp - Final Project Completion",
+        issuer: "Nusacodes",
+        year: "2026",
+        fileId: "1cGNGdpNJQbD_O_vNz0kJVTUsWpi1Aj2W",
+      },
+      {
         title: "QA Engineer Bootcamp",
         issuer: "Nusacodes",
         year: "2026",
